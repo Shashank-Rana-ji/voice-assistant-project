@@ -1,0 +1,9 @@
+Always run from root folder:
+cd Shashank-AI
+python main.py
+
+venv steps:
+cd Shashank-AI
+python -m venv venv
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+venv\Scripts\Activate.ps1

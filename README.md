@@ -1,2 +1,11 @@
-# voice-assistant-project
-An AI-based voice assistant that can execute system commands, open apps/websites, and understand user emotions using speech recognition and NLP.
+# Shashank AI 🤖
+
+Voice Assistant with:
+- Speech Recognition (Google)
+- Text-to-Speech
+- Emotion Detection
+- GUI Interface
+
+## Run
+pip install -r requirements.txt
+python main.py
